@@ -2,6 +2,14 @@
 
 A simplified banking platform demonstrating financial transaction handling, double-entry bookkeeping, and a clean user interface.
 
+## Github Link
+  - https://github.com/alex-khimchenko/banking
+
+## Demo
+
+ - Application(deployed to Vercel): https://banking-opal-eight.vercel.app/ 
+ - Backend API(deployed to Render): https://banking-oawl.onrender.com
+
 ## Tech Stack
 
 ### Backend
